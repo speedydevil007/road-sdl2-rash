@@ -60,9 +60,9 @@ The wide view and the draw distance only change what is drawn: a race plays out 
 * **Smooth scaling filter.** The picture is scaled to your display with a Catmull-Rom filter by default. Sharp, nearest, linear, integer scaling and CRT scanlines are in the options.
 * **Options menu (F1).** Fullscreen, filter, resolution, VSync, volumes, controller and more, changeable mid-race.
 * **Native performance.** The game's code runs directly on your CPU as compiled C, with no emulation layer in between.
-* **Faithful audio.** MIDI music through [TinySoundFont](https://github.com/schellingb/tinysoundfont) with the game's own AWE32 instrument banks and the GeneralUser GS SoundFont. Optional **in-race music** plays the soundtrack through the races. The menu music moves to the next song after each race, and you can pick another SoundFont (`.sf2`) in the options.
+* **Faithful audio.** MIDI music through [TinySoundFont](https://github.com/schellingb/tinysoundfont) with the game's own AWE32 instrument banks and the GeneralUser GS SoundFont. Optional **in-race music** plays the soundtrack through the races. The menu music moves to the next song after each race, and you can pick another SoundFont (`.sf2`) in the options. The Restroom's **Sound Mix** sets the game's own volumes: master, menu music, your engine, effects, race music, other engines and the police siren.
 * **Saved games.** Load Game and Save Game As open a list of your saves; a new save takes a typed name.
-* **Works with the Steam edition.** The files of *Road Rash* on Steam (the 30th Anniversary release) work as well as the 1996 CD's.
+* **Works with the Steam edition.** The files of *Road Rash* on Steam (the 30th Anniversary release) work as well as the 1996 CD's. Players report that the GOG edition works the same way.
 * **Videos.** With the game's `VIDEO` folder copied in, the logos, the intro and the race videos play, decoded by the port itself.
 * **Checked against the original.** 14 scripted race replays must match the original game's results frame for frame before a build is released.
 * **Classic HUD toggle (F10)** and the original Escape-to-quit prompt in races.
@@ -87,6 +87,7 @@ This is a "bring your own game" port: **no game files are included.** Copy these
 | Your copy | Copy these |
 | :--- | :--- |
 | **Steam** (30th Anniversary release) | `RoadRash95.exe`, `AUDIO/`, `DATA/`, `IMAGES/`, `TEXT/`, `VIDEO/` (in Steam: right-click the game → Manage → Browse local files) |
+| **GOG** (30th Anniversary release) | The same files as for Steam, from the game's install folder (reported working by players) |
 | **1996 PC CD-ROM or ISO** | `ROADRASH.EXE`, `AUDIO/`, `DATA/`, `IMAGES/`, `TEXT/`, and `VIDEO/` for the videos |
 
 The port reads the files and changes nothing in them. The Steam edition is supported for its `RoadRash95.exe` of October 2026; if Steam updates the game and the port says it does not know the file, get the port's newer release. The web edition takes the 1996 files only.

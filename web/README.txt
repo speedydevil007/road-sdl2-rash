@@ -76,6 +76,15 @@ SAVED GAMES (Restroom: Load Game, Save Game As)
   file there (or next to the program). Player Name in the Restroom takes a
   typed name. The web edition has no list: it keeps one save.
 
+SOUND MIX (Restroom: Sound Mix)
+  The game's own volumes: master, interface (the menu music), your engine, sound
+  effects, game music (the MIDI music of the races), other engines and the police
+  siren, each with a Mute box, and Swap speakers. Up/Down picks, Left/Right changes
+  (Shift: by 1), Space mutes, Enter keeps them, Esc puts back what there was; the
+  mouse drags a bar and clicks a box. They are saved and come back next time; the
+  race's sounds take them from the next race. F1's music and effects volume act on
+  top of these.
+
   In the browser F11 is the browser's own fullscreen.
 
 WHAT IS DIFFERENT IN THE BROWSER

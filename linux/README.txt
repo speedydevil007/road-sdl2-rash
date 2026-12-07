@@ -96,6 +96,15 @@ SAVED GAMES (Restroom: Load Game, Save Game As)
   file there (or next to the program). Player Name in the Restroom takes a
   typed name. The web edition has no list: it keeps one save.
 
+SOUND MIX (Restroom: Sound Mix)
+  The game's own volumes: master, interface (the menu music), your engine, sound
+  effects, game music (the MIDI music of the races), other engines and the police
+  siren, each with a Mute box, and Swap speakers. Up/Down picks, Left/Right changes
+  (Shift: by 1), Space mutes, Enter keeps them, Esc puts back what there was; the
+  mouse drags a bar and clicks a box. They are saved and come back next time; the
+  race's sounds take them from the next race. F1's music and effects volume act on
+  top of these.
+
 WHAT THE GAME WRITES
   Everything goes to port/userdata/ in this folder: roadrash.ini (options),
   registry (the game's own stored options), saves/ (the saved careers),
@@ -109,7 +118,8 @@ MODS
 
 IF SOMETHING GOES WRONG
   Read port/userdata/last_run.log.
-  No sound: check the system volume, then Music and Effects volume in F1 (Options).
+  No sound: check the system volume, then Music and Effects volume in F1 (Options),
+  then Restroom -> Sound Mix (a volume at 0 or a Mute box ticked).
   Small hitches while racing: set Race resolution to 640x480 in F1 (Options).
   The game's videos (logos, intro, race videos) play when you have them: a
   VIDEO/ folder next to ROADRASH.EXE. The program decodes them itself; no
