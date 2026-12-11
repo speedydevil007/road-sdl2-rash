@@ -56,6 +56,7 @@ KEYS
   Esc                   back; in a race: holds the race and asks, Esc again quits,
                         any other key goes on
   Pause                 pauses a race (any key goes on)
+  Mouse                 in the menus: point to pick, click to choose
   Letters, Ctrl, Shift, Space   the original game's other controls
   Other keys for the race: Restroom, Configure Input (in the game's own menus).
   Pick a control, then press the key you want for it. "Keyboard defaults"
