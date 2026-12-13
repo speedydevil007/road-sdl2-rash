@@ -112,7 +112,9 @@ The port reads the files and changes nothing in them. The Steam edition is suppo
 | **Steer** | Left / Right | Left stick / D-Pad |
 | **Accelerate** | Up | Right trigger / A |
 | **Brake** | Down | Left trigger |
-| **Attack** (punch, kick, club) | Space / Ctrl / Alt | X / Y / LB (left), B / RB (right) |
+| **Swing** (a punch, or the club or chain you hold) | Insert / keypad 0 | X / LB |
+| **Backhand** | Space | Y |
+| **Kick** | Enter | B / RB |
 | **Nitro** (nitro bikes) | N | A |
 | **Pause** | Pause | Start |
 | **Quit the race** | Esc (asks first; Esc again quits) | — |

@@ -32,12 +32,15 @@ the original game's files as ONE file, index.data, which is not in it.
 
 KEYS
   Arrow keys            steer, speed up, brake; move in the menus
-  Enter                 confirm, pause
+  Enter                 confirm in the menus; in a race: kick
+  Insert or keypad 0    in a race: swing (a punch, or the club or chain you hold;
+                        hold it to keep punching)
+  Space                 in a race: backhand
   Esc                   back; in a race: holds the race and asks, Esc again quits,
                         any other key goes on
   Pause                 pauses a race (any key goes on)
   Mouse                 in the menus: point to pick, click to choose
-  Letters, Ctrl, Shift, Space   the original game's other controls
+  N                     nitro, on the nitro bikes
   Other keys for the race: Restroom, Configure Input (in the game's own menus).
   Pick a control, then press the key you want for it. "Keyboard defaults"
   there puts the keys back. The gamepad follows: its buttons press whatever
@@ -52,8 +55,9 @@ GAMEPAD (Xbox-style, connected before starting)
   Right trigger or A    speed up (in race), confirm (in menus)
   A                     also nitro, on the nitro bikes (the N key)
   Left trigger          brake (in race)
-  B or right shoulder   attack right (kick / club) in race, back / cancel (in menus)
-  X, Y or left shoulder attack left (punch / club)
+  B or right shoulder   kick (in race), back / cancel (in menus)
+  X or left shoulder    swing: a punch, or the club or chain you hold (in race)
+  Y                     backhand (in race)
   Start                 pause (in race), confirm (in menus)
   Back                  next music track (in race), back / cancel (in menus)
 
