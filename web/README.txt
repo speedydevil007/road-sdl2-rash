@@ -70,9 +70,10 @@ OPTIONS (F1 / Shift+F10)
   volume, controller, controller rumble (hits, collisions and crashes), in-race music
   (off by default: a song of the soundtrack starts with each race in place of its MIDI
   music, and stops for the loading and the videos), menu music (the next song after
-  each race, or always the same one), SoundFont (the instruments of the MIDI music:
-  put other .sf2 files into port/assets and pick one; used from the next song) and
-  more. The list scrolls.
+  each race; shuffle: a random song at the start, after each race and when a song
+  ends; or always the same song), SoundFont (the instruments of the MIDI music: put
+  other .sf2 files into port/assets and pick one; used from the next song) and more.
+  The list scrolls.
 
 SAVED GAMES (Restroom: Load Game, Save Game As)
   Both open a list. Save Game As: type a name and press Enter, or pick a save
