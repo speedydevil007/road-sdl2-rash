@@ -60,6 +60,8 @@ KEYS
   Pick a control, then press the key you want for it. "Keyboard defaults"
   there puts the keys back. The gamepad follows: its buttons press whatever
   keys the controls have.
+  Typed in a race       the original's cheat codes: xyzzy first, then for example
+                        spoon! (nitro) or thwack! (a chain); all in MODS.md
   F1 or Shift+F10       options (the game pauses while they are open)
   F10                   toggle HUD style (classic dashboard / minimal)
   F11 or Alt+Enter      fullscreen or window

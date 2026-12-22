@@ -137,6 +137,17 @@ physics_air_drag_percent = 70     # higher top speed
 bike.swallow.brakes = -150        # sharper starter-bike brakes
 ```
 
+**Cheats.** These four lines keep you and your bike undamaged and make the rivals so slow that you can easily win:
+
+```ini
+player_damage_percent = 0
+player_bike_damage_percent = 0
+rival_pace_percent = 25
+rival_chase_percent = 25
+```
+
+The original game's typed cheat codes work too: during a race type `xyzzy`, then for example `spoon!` (nitro), `thwack!` (a chain) or `bribe` and Enter (removes the cop). [MODS.md](MODS.md) lists them all.
+
 For the Plus tuning preset, copy `port/userdata/mods-plus.ini.example` to `port/userdata/mods.ini`. [MODS.md](MODS.md) documents every setting.
 
 > [!NOTE]

@@ -35,7 +35,7 @@ Measured effects come from scripted Napa races at the first level
 
 | Key | What it changes | Measured |
 |---|---|---|
-| `rival_pace_percent` | how hard rivals ride (their pace before catching up or easing off, and their top pace when chasing) | 50: the field much slower (you can win); 120: faster at every point. **Above 120 is not understood**: 150 is faster for a minute, then slower. Keep to 50..120 |
+| `rival_pace_percent` | how hard rivals ride (their pace before catching up or easing off, and their top pace when chasing) | 50: the field much slower (you can win); 120: faster at every point. **Above 120 is not understood**: 150 is faster for a minute, then slower. Below 50 they crawl (25: you ride away from them) but never stop, not even at 0. For a real race keep to 50..120 |
 | `rival_chase_percent` | the lowest pace a rival keeps while chasing someone | 200: field median ahead of the original |
 
 ### Rivals: fights
@@ -96,6 +96,18 @@ Rivals gain less from lower air drag: their AI decides their speed (use
 `rival_pace_percent` for them). There is no speed-limit setting: the game's
 30,000 limit only acts in crashes.
 
+### You: damage
+
+Percentages of the original damage (0 = none, 100 = original). Only for you, never the
+rivals, and not in multiplayer.
+
+| Key | What it changes | Measured (one race with fights) |
+|---|---|---|
+| `player_damage_percent` | what hits take from your health | lowest health 87 of 142 originally; 0: stays 142 |
+| `player_bike_damage_percent` | what hits take from your bike | lowest condition 1000 of 2500 originally; 0: stays 2500 |
+
+You still fall off when you crash, and the police can still catch you.
+
 ### The field and traffic
 
 | Key | What it changes |
@@ -112,6 +124,15 @@ Copy one block into `port/userdata/mods.ini`.
 rival_feud_percent = 200
 rival_grudge_generic_percent = 100
 rival_retaliation_percent = 200
+```
+
+```ini
+# Cheats: no damage to you or your bike, and rivals so slow that you win
+# (in a test race the rider went from last to first by the middle of the course)
+player_damage_percent = 0
+player_bike_damage_percent = 0
+rival_pace_percent = 25
+rival_chase_percent = 25
 ```
 
 ```ini
@@ -199,20 +220,26 @@ The rule: the original value is the default, and a race with no mods must
 stay identical to the original frame by frame (`port/TESTING.md`,
 deterministic race).
 
-## 8. The original's cheat codes (found while naming the lifted C)
+## 8. The original's cheat codes
 
-The game has typed cheat codes; they need no mod. The code is in two tables, 0x463600 and
-0x463680 (each character is stored as two bytes that add up to it, so they do not show as text in
-the executable); `cheat_key_typed` and `cheat_code_match` in the lifted C read them. Decoded:
+The game has typed cheat codes; they need no mod. Type them during a race, on the
+keyboard, one key after another. **Type `xyzzy` first**: the codes marked * do nothing
+before it. Your name on the screen changes colour while cheats are on.
 
-| Code | Effect (from the function it calls) |
+| Code | Effect |
 |---|---|
-| `xyzzy` | cheat mode on; arms `plugh`, which turns it off again |
-| `yes,occifer` then Enter, `bribe` then Enter | removes the cop (the rider removal 0x4073a0) |
-| `spoon!` | nitro (`nitro_setup` with fixed values) |
-| `thwack!` | gives the player weapon 2 |
-| `k'thunk!` | gives the player weapon 1 |
-| `heinz`, `callgeorge.` | toggle the flags 0x4c8029 and 0x4753c8 |
-| `ungh!`, `jaratae`, `riffraff` | toggle palette effects (0x47e9dc, 0x47e9e4, 0x47e9e0) |
+| `xyzzy` | cheats on; `plugh` turns them off again |
+| `k'thunk!` * | gives you a club |
+| `thwack!` * | gives you a chain |
+| `spoon!` * | ten nitro charges and a full tank, on any bike (N fires one) |
+| `bribe` then Enter *, `yes,occifer` then Enter * | removes the cop who is in the race; another can come later |
+| `heinz` | shows debugging numbers on the screen; again to hide them |
+| `ungh!`, `jaratae`, `riffraff` | other names for six of the riders; `riffraff` gives the usual ones |
+| `callgeorge.` | the game's demo mode, on and off (what it does in a race is not fully checked) |
 
-The first table is ignored in multiplayer. What the flag toggles do in play has not been checked.
+The keys you type still work as controls: N fires nitro, Enter kicks. A wrong letter means
+starting the code again. The marked codes and `xyzzy` do not work in multiplayer.
+
+For developers: the codes are in two tables, 0x463600 and 0x463680, each character stored as
+two bytes that add up to it; `cheat_key_typed` and `cheat_code_match` read them. The search
+stops at the first empty entry, 0x463610, which `xyzzy` fills with `plugh`: hence `xyzzy` first.

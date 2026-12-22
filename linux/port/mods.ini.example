@@ -46,6 +46,12 @@
 # racers only: the game's tables hold at most 15 bikers and a cop.
 # racer_count = 15
 
+# --- You: damage ---------------------------------------------------------------
+# Percent of the original (0..1000), only for the player, not in multiplayer.
+# 0 = no damage: health or the bike never runs out. A crash still throws you off.
+# player_damage_percent = 100
+# player_bike_damage_percent = 100
+
 # --- Rivals -------------------------------------------------------------------
 # Percent of the original (0..1000). Applies to every rival (never the player).
 # rival_pace_percent: how hard rivals ride (the per-level pace they start from
@@ -53,6 +59,7 @@
 # rival_chase_percent: the lowest pace a rival keeps while chasing a target.
 # Tested: pace 50 makes the field much slower, 120 faster; 150 is faster only
 # for the first minute and then slower than the original (not understood yet).
+# 25 for both lets you ride away from the whole field.
 # rival_pace_percent = 100
 # rival_chase_percent = 100
 
