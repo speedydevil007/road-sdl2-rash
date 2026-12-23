@@ -121,6 +121,7 @@ The port reads the files and changes nothing in them. The Steam edition is suppo
 | **Next music track** | — | Back / Select |
 | **Confirm / Back in menus** | Enter / Esc | A or Start / B or Back |
 | **Options menu** | F1 (also Shift+F10 or `` ` ``) | — |
+| **Stay on the bike** (a cheat, on or off in a race) | F8 | — |
 | **HUD mode** | F10 | — |
 | **Fullscreen** | F11 / Alt+Enter | — |
 | **Quit the game** | F12 | — |
@@ -145,6 +146,8 @@ player_bike_damage_percent = 0
 rival_pace_percent = 25
 rival_chase_percent = 25
 ```
+
+Press **F8** during a race for **Stay on the bike**: crashes, oncoming cars included, no longer throw you off. It is also in the F1 options, and off until you turn it on.
 
 The original game's typed cheat codes work too: during a race type `xyzzy`, then for example `spoon!` (nitro), `thwack!` (a chain) or `bribe` and Enter (removes the cop). [MODS.md](MODS.md) lists them all.
 

@@ -48,7 +48,8 @@
 
 # --- You: damage ---------------------------------------------------------------
 # Percent of the original (0..1000), only for the player, not in multiplayer.
-# 0 = no damage: health or the bike never runs out. A crash still throws you off.
+# 0 = no damage: health or the bike never runs out. A crash still throws you off,
+# unless "Stay on the bike" is on (F8 in a race, or the F1 options).
 # player_damage_percent = 100
 # player_bike_damage_percent = 100
 

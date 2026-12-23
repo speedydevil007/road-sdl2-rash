@@ -63,6 +63,8 @@ KEYS
   Typed in a race       the original's cheat codes: xyzzy first, then for example
                         spoon! (nitro) or thwack! (a chain); all in MODS.md
   F1 or Shift+F10       options (the game pauses while they are open)
+  F8                    in a race: stay on the bike, on or off (a cheat: crashes do
+                        not throw you off; also in the options)
   F10                   toggle HUD style (classic dashboard / minimal)
   F11 or Alt+Enter      fullscreen or window
   F12                   quit at once

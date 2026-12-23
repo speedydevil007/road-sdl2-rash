@@ -108,6 +108,19 @@ rivals, and not in multiplayer.
 
 You still fall off when you crash, and the police can still catch you.
 
+### You: stay on the bike
+
+A cheat in the F1 options, not in mods.ini: **Stay on the bike (F8)**, off by default. F8
+switches it during a race. While it is on, no collision throws you off: not oncoming traffic
+(the original throws you off when you meet a vehicle at a closing speed over 6000, which
+oncoming cars nearly always reach and cars going your way seldom do), nor walls, long drops or
+leaning too far. The crash still stops the bike and damages it.
+
+You still come off when a punch, kick or weapon hits you with no health or bike condition left
+(the two damage settings above at 0 prevent that), and falling off the edge of the
+course still ends the race. It does nothing in multiplayer. In a test ride through the
+oncoming traffic of the Napa course the rider had 37 hits and no fall.
+
 ### The field and traffic
 
 | Key | What it changes |
