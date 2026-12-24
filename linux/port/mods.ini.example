@@ -1,11 +1,12 @@
 # Road Rash mod settings (hosted builds: the Windows, Linux and web builds from
-# port/host). Copy to port/userdata/mods.ini (or $RR_SETTINGS_DIR/mods.ini).
+# port/host). Copy to port/userdata/mods.ini (or $RR_SETTINGS_DIR/mods.ini),
+# unless you already have that file: then copy only the lines you want.
 #
 # Every setting is off by default: an absent file or key keeps the original
 # game. Lines are "key = value"; '#' starts a comment; keys ignore case.
 # RR_MODS="key=value;key=value" overrides the file for one run.
 # You do not have to edit this file: F7 in the game (or F1, Mods) changes the
-# same settings and keeps them here.
+# same settings and keeps them in that file.
 # The game prints one "[mods]" line per active setting and warns about any key
 # it does not know. RR_MODS_TRACE=1 also prints every bike loaded for a racer
 # (racer type, bike number, throttle and brake caps) and every changed value;

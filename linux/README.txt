@@ -131,11 +131,14 @@ WHAT THE GAME WRITES
   registry (the game's own stored options), saves/ (the saved careers),
   last_run.log (messages of the last run). To move your progress to another
   copy, copy port/userdata.
+  To update, unpack a newer release over this folder: it has none of these
+  files in it, so your options, saves and mods stay.
 
 MODS
-  Press F7 in the game, or edit port/userdata/mods.ini (the settings are in
-  port/mods.ini.example; MODS.md explains them). With no mods the game is the
-  original.
+  Press F7 in the game. What you change there is kept in
+  port/userdata/mods.ini, a file that is made with the first change. To write
+  it yourself, start with a copy of port/mods.ini.example (it lists the
+  settings; MODS.md explains them). With no mods the game is the original.
 
 IF SOMETHING GOES WRONG
   Read port/userdata/last_run.log.

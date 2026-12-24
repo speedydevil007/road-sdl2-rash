@@ -24,12 +24,14 @@ Linux, ARM and browser builds (not in the developer build `port/game`).
   options work the same way. On a gamepad: D-pad, A and B, once the options are open.
 
 The menu keeps its changes in `port/userdata/mods.ini` when you close it, and leaves your own lines
-and comments there alone. (In the browser nothing is kept after the page is closed.)
+and comments there alone. The first change makes the file. Releases after v1.3.8 do not contain it,
+so unpacking a newer one over your folder keeps your mods. (In the browser nothing is kept after the
+page is closed.)
 
 **Without the menu**, three ways, strongest last:
 
-1. **A file**: copy `port/mods.ini.example` to
-   `port/userdata/mods.ini` and remove the `#` in front of the lines you want.
+1. **A file**: `port/userdata/mods.ini`. If the menu has not made one yet, copy
+   `port/mods.ini.example` to that name and remove the `#` in front of the lines you want.
    Lines are `key = value`; `#` starts a comment; case does not matter.
    Delete the line (or the file) to go back to the original.
 2. **For one run** (tests): the variable `RR_MODS`, entries separated by `;`,

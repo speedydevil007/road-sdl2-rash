@@ -92,7 +92,7 @@ This is a "bring your own game" port: **no game files are included.** Copy these
 | **GOG** (30th Anniversary release) | The same files as for Steam, from the game's install folder (reported working by players) |
 | **1996 PC CD-ROM or ISO** | `ROADRASH.EXE`, `AUDIO/`, `DATA/`, `IMAGES/`, `TEXT/`, and `VIDEO/` for the videos |
 
-The port reads the files and changes nothing in them. The Steam edition is supported for its `RoadRash95.exe` of October 2026; if Steam updates the game and the port says it does not know the file, get the port's newer release. The web edition takes the 1996 files only.
+The port reads the files and changes nothing in them. **To update,** unpack the newer release over your folder: your game files, options, saves and mods stay. The Steam edition is supported for its `RoadRash95.exe` of October 2026; if Steam updates the game and the port says it does not know the file, get the port's newer release. The web edition takes the 1996 files only.
 
 | Platform | Folder | How to start |
 | :--- | :--- | :--- |
@@ -134,7 +134,7 @@ The port reads the files and changes nothing in them. The Steam edition is suppo
 
 Press **F7** during a race (it pauses) or in the menus. Each row of the mods menu has ready-made choices, for example *as level 5* for how the rivals ride or fight, and most open a page with every setting behind them. A short text says what a setting does and whether it acts at once or from the next race. **Reset to the original game** puts everything back.
 
-The menu keeps its changes in `port/userdata/mods.ini`, which you can also edit yourself. Every line ships commented out, so the game starts with its 1996 balance. Remove the `#` from a line to turn it on:
+The menu keeps its changes in `port/userdata/mods.ini`, a file that is made with the first change; without it the game has its 1996 balance. You can also write it yourself: copy `port/mods.ini.example` to that name and remove the `#` from a line to turn it on:
 
 ```ini
 rival_feud_percent = 200          # rivals fight each other more
@@ -155,7 +155,7 @@ Press **F8** during a race for **Stay on the bike**: crashes, oncoming cars incl
 
 The original game's typed cheat codes work too: during a race type `xyzzy`, then for example `spoon!` (nitro), `thwack!` (a chain) or `bribe` and Enter (removes the cop). [MODS.md](MODS.md) lists them all.
 
-For the Plus tuning preset, copy `port/userdata/mods-plus.ini.example` to `port/userdata/mods.ini`. [MODS.md](MODS.md) documents every setting.
+For the Plus tuning preset, copy `port/userdata/mods-plus.ini.example` to `port/userdata/mods.ini` (this replaces the mods you have set). [MODS.md](MODS.md) documents every setting.
 
 > [!NOTE]
 > **Source code:** the complete decompiled C source (~97,000 lines of structured, typed, readable C with modding hooks and tools) is in final cleanup and will be open-sourced soon.

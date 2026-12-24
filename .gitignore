@@ -10,6 +10,9 @@ desktop.ini
 port/userdata/saves/
 port/userdata/last_run.log
 
+# The player's own mods: a release must never contain this file (it would replace theirs)
+**/port/userdata/mods.ini
+
 # Original 1996 proprietary game assets (BYOG policy)
 ROADRASH.EXE
 roadrash.exe
