@@ -63,6 +63,8 @@ KEYS
   Typed in a race       the original's cheat codes: xyzzy first, then for example
                         spoon! (nitro) or thwack! (a chain); all in MODS.md
   F1 or Shift+F10       options (the game pauses while they are open)
+  F7                    mods: rivals, bikes, traffic, damage and more (also in
+                        the options)
   F8                    in a race: stay on the bike, on or off (a cheat: crashes do
                         not throw you off; also in the options)
   F10                   toggle HUD style (classic dashboard / minimal)
@@ -81,7 +83,9 @@ GAMEPAD (Xbox-style, connected before starting)
   Back                  next music track (in race), back / cancel (in menus)
 
 OPTIONS (F1 / Shift+F10)
-  Up/Down picks, Left/Right changes, Esc or F1 closes: fullscreen, picture
+  Up/Down picks, Left/Right changes, Esc or F1 closes. With the mouse: point at a
+  row and click its value (its < goes the other way); the wheel scrolls, the right
+  button goes back. The options: mods (see below), fullscreen, picture
   filter, race resolution (1280x960 or 640x480), wide race view (Plus mode only:
   16:9, more road on each side, the dashboard in the middle), draw distance (Plus mode
   only: far or farthest shows the road and scenery 48 or 64 strips ahead in place of
@@ -93,6 +97,13 @@ OPTIONS (F1 / Shift+F10)
   ends; or always the same song), SoundFont (the instruments of the MIDI music: put
   other .sf2 files into port/assets and pick one; used from the next song) and more.
   The list scrolls.
+
+MODS (F7, or F1 and then Mods)
+  How the rivals ride and fight (also as at another level), the number of riders,
+  traffic, road and speed, bikes, damage to you. Left/Right goes through the
+  ready-made choices, Enter opens every setting of a row, Esc goes back; the text
+  below the list says what a row does and when it acts. "Reset to the original
+  game" puts everything back. Kept in port/userdata/mods.ini.
 
 SAVED GAMES (Restroom: Load Game, Save Game As)
   Both open a list. Save Game As: type a name and press Enter, or pick a save
@@ -117,8 +128,8 @@ WHAT THE GAME WRITES
   copy, copy port\userdata.
 
 MODS
-  See MODS.md. Copy port\mods.ini.example to port\userdata\mods.ini and
-  remove the # in front of the lines you want. With no mods the game is the
+  Press F7 in the game, or edit port\userdata\mods.ini (the settings are in
+  port\mods.ini.example; MODS.md explains them). With no mods the game is the
   original.
 
 IF SOMETHING GOES WRONG

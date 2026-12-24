@@ -58,8 +58,9 @@ The wide view and the draw distance only change what is drawn: a race plays out 
 
 * **Full controller support.** Xbox, PlayStation, Switch Pro and Steam Deck controllers work out of the box: analog steering, triggers for throttle and brake, and the game's own "Configure Input" screen for remapping. Rumble on hits, collisions and crashes.
 * **Smooth scaling filter.** The picture is scaled to your display with a Catmull-Rom filter by default. Sharp, nearest, linear, integer scaling and CRT scanlines are in the options.
-* **Mouse in the menus.** Point at an item to pick it and click to choose it, as in the original game.
+* **Mouse in the menus.** Point at an item to pick it and click to choose it, as in the original game. The F1 options and the mods menu work the same way.
 * **Options menu (F1).** Fullscreen, filter, resolution, VSync, volumes, controller and more, changeable mid-race.
+* **Mods menu (F7).** How the rivals ride and fight (also as at another level), the number of riders, traffic, road and speed, bikes and damage, with ready-made choices, your own values and one step back to the original game. See [Modding](#modding).
 * **Native performance.** The game's code runs directly on your CPU as compiled C, with no emulation layer in between.
 * **Faithful audio.** MIDI music through [TinySoundFont](https://github.com/schellingb/tinysoundfont) with the game's own AWE32 instrument banks and the GeneralUser GS SoundFont. Optional **in-race music** plays the soundtrack through the races. The menu music moves to the next song after each race (or shuffles), and you can pick another SoundFont (`.sf2`) in the options. The Restroom's **Sound Mix** sets the game's own volumes: master, menu music, your engine, effects, race music, other engines and the police siren.
 * **Saved games.** Load Game and Save Game As open a list of your saves; a new save takes a typed name.
@@ -121,6 +122,7 @@ The port reads the files and changes nothing in them. The Steam edition is suppo
 | **Next music track** | — | Back / Select |
 | **Confirm / Back in menus** | Enter / Esc | A or Start / B or Back |
 | **Options menu** | F1 (also Shift+F10 or `` ` ``) | — |
+| **Mods menu** | F7 | — |
 | **Stay on the bike** (a cheat, on or off in a race) | F8 | — |
 | **HUD mode** | F10 | — |
 | **Fullscreen** | F11 / Alt+Enter | — |
@@ -130,7 +132,9 @@ The port reads the files and changes nothing in them. The Steam edition is suppo
 
 ## Modding
 
-Both the desktop and web builds read `port/userdata/mods.ini`. Every line ships commented out, so the game starts with its 1996 balance. Remove the `#` from a line to turn it on:
+Press **F7** during a race (it pauses) or in the menus. Each row of the mods menu has ready-made choices, for example *as level 5* for how the rivals ride or fight, and most open a page with every setting behind them. A short text says what a setting does and whether it acts at once or from the next race. **Reset to the original game** puts everything back.
+
+The menu keeps its changes in `port/userdata/mods.ini`, which you can also edit yourself. Every line ships commented out, so the game starts with its 1996 balance. Remove the `#` from a line to turn it on:
 
 ```ini
 rival_feud_percent = 200          # rivals fight each other more

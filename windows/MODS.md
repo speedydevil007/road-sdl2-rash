@@ -10,9 +10,25 @@ Linux, ARM and browser builds (not in the developer build `port/game`).
 
 ## 1. Switch mods on
 
-Three ways, strongest last:
+**In the game:** press **F7**, or F1 and then *Mods*, in a race (it pauses) or in the menus.
 
-1. **A file** (normal use): copy `port/mods.ini.example` to
+- Each row is one side of the game: how the rivals ride, how they fight, the number of riders, the
+  traffic, road and speed, the bikes, damage to you. Left and Right go through its ready-made
+  choices. Enter opens a page with every setting behind them; change one and the row says
+  *your own*.
+- The text below the list says what the selected row does, and whether it acts at once or from the
+  next race. Yellow values differ from the original game.
+- *Reset to the original game* puts everything back.
+- With the mouse: point at a row, click its value to change it (its `<` goes the other way), click
+  its name to open its page; the wheel moves up and down, the right button goes back. The other F1
+  options work the same way. On a gamepad: D-pad, A and B, once the options are open.
+
+The menu keeps its changes in `port/userdata/mods.ini` when you close it, and leaves your own lines
+and comments there alone. (In the browser nothing is kept after the page is closed.)
+
+**Without the menu**, three ways, strongest last:
+
+1. **A file**: copy `port/mods.ini.example` to
    `port/userdata/mods.ini` and remove the `#` in front of the lines you want.
    Lines are `key = value`; `#` starts a comment; case does not matter.
    Delete the line (or the file) to go back to the original.
@@ -23,7 +39,8 @@ Three ways, strongest last:
    written `%3B`:
    `http://localhost:8765/?RR_MODS=racer_count%3D6%3Brival_feud_percent%3D200`
 
-Changes take effect when the game starts (restart it after editing).
+Edits to the file take effect when the game starts (restart it after editing). A setting given by
+`RR_MODS` is fixed for that run: the menu shows it in gray.
 
 ## 2. All settings
 
@@ -37,6 +54,9 @@ Measured effects come from scripted Napa races at the first level
 |---|---|---|
 | `rival_pace_percent` | how hard rivals ride (their pace before catching up or easing off, and their top pace when chasing) | 50: the field much slower (you can win); 120: faster at every point. **Above 120 is not understood**: 150 is faster for a minute, then slower. Below 50 they crawl (25: you ride away from them) but never stop, not even at 0. For a real race keep to 50..120 |
 | `rival_chase_percent` | the lowest pace a rival keeps while chasing someone | 200: field median ahead of the original |
+| `rival_ride_level = 0..5` | rivals ride as at this level, whatever level you race at: its pace, bikes and start places (0 = the race's own level) | 5 (and `rival_fight_level = 5`) in a level 1 race: the leader was exactly as far as in a real level 5 race after 20, 60 and 100 seconds |
+
+A pace changed during a race also changes the riders who are out of sight, in proportion.
 
 ### Rivals: fights
 
@@ -50,6 +70,7 @@ grudge against the hitter; grudges then cool down again.
 | `rival_grudge_player_percent` | grudges against you | original 0 on you; 200: 4 |
 | `rival_retaliation_percent` | how much a hit raises the grudge against the hitter (feuds that last) | changes the race only when rivals already fight (use with feud) |
 | `rival_grudge_generic_percent` | lets rivals hold a grudge against the 6 riders in slots 9..14, whom nobody targets in the original (0 = original, 100 = like any rival) | 100: 16 attacks on them; with feud 200: 62 |
+| `rival_fight_level = 0..5` | rivals fight as at this level: how readily they attack, how often a strong grudge becomes a blow, and the weapons they start with (0 = the race's own level) | 5, in a level 1 race: 56 attacks on rivals (original 6), 8 on you (original 0) |
 
 These never change you or the police.
 
@@ -80,6 +101,11 @@ Bikes 7 to 10 are the nitro bikes.
 
 Measured: `bike.all.power = 60` puts you 15% further along at the same moment
 early in a race.
+
+Two more keys change every bike by a percentage of its own value, so that the bikes keep their
+differences: `bike_power_percent` and `bike_brakes_percent` (100 = original). These are the ones in
+the menu. Measured with both at 150: about 18% further along after 100 seconds. A `bike.` line for
+the same field wins. All bike settings act from the next race.
 
 The shop's text and prices do not change.
 
@@ -161,6 +187,12 @@ rival_grudge_player_percent = 200
 ```
 
 ```ini
+# Level 5 rivals, whatever level you race at
+rival_ride_level = 5
+rival_fight_level = 5
+```
+
+```ini
 # Fast bikes
 physics_air_drag_percent = 70
 ```
@@ -210,7 +242,8 @@ More detail:
 - `rival_pace_percent` above 120: the result is not understood yet.
 - Hits by riders in slots 9..14 do not raise grudges (the original's rule).
 - No setting yet for gearing, rolling drag, or more than 15 racers.
-- Mods are read at start only; the F1 Options menu does not show them.
+- The number of riders and the bikes change from the next race, not during one.
+- `rival_ride_level` and `rival_fight_level` do nothing in multiplayer.
 - Careers: the prize money and qualifying with fewer racers are not checked.
 - Nothing here has been played on a screen yet, only measured in headless
   races.
@@ -219,7 +252,8 @@ More detail:
 
 All mods are in `port/game/mods.c` (the comment at its top explains each key
 and the game code behind it), reading `mods.ini` through
-`port/game/mods_config.c`. They attach to the translated game in three ways
+`port/game/mods_config.c`. The menu's rows, ready-made choices and texts are
+in `mods_menu.c`. They attach to the translated game in three ways
 (`port/host/build_game.sh`):
 
 - **hooks** (`recomp.py --after-hooks`, `--around-hooks`): run code after or
