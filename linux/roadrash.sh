@@ -7,9 +7,9 @@ say() {   # a dialog where there is one (the Steam Deck's game mode has no termi
     if command -v kdialog >/dev/null 2>&1; then kdialog --title "Road Rash" --error "$1" 2>/dev/null
     elif command -v zenity >/dev/null 2>&1; then zenity --error --title="Road Rash" --text="$1" 2>/dev/null; fi
 }
-for need in roadrash.exe audio data images text; do
+for need in 'roadrash\(95\)\{0,1\}\.exe' audio data images text; do   # ROADRASH.EXE, or RoadRash95.exe of the Steam edition
     if ! ls | grep -qix "$need"; then
-        say "The original game's files are missing or incomplete. Copy ROADRASH.EXE, AUDIO, DATA, IMAGES, TEXT and port/assets/awe into this folder (see README.txt)."
+        say "The original game's files are missing or incomplete. Copy ROADRASH.EXE (Steam edition: RoadRash95.exe) and the folders AUDIO, DATA, IMAGES and TEXT into this folder (see README.txt)."
         exit 1
     fi
 done
