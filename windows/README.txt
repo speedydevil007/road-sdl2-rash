@@ -22,8 +22,12 @@ are not in it.
   plays with general instruments.
 
   VIDEOS (optional): copy the game's VIDEO\ folder here as well and the
-  logos, the intro and the race videos play (the .AVI files: Cinepak video,
-  decoded by the program itself).
+  logos, the intro and the race videos play. The Steam edition has each one
+  twice in it: an .AVI of 1996 and a much sharper .mp4. "Videos" in F1
+  (Options) chooses: standard (.AVI), high-res (.mp4) or high-res upscaled
+  (a second set of .mp4: copy the folder VIDEO_UP too, 1 GB). Windows itself
+  decodes the .mp4 files; where it cannot, the .AVI plays. "Small videos" in
+  the game's own options are always the .AVI.
 
   FROM THE STEAM EDITION (Road Rash, the 30th Anniversary release): open
   the game's folder (in Steam: right-click the game, Manage, Browse local
@@ -95,8 +99,9 @@ OPTIONS (F1 / Shift+F10)
   music, and stops for the loading and the videos), menu music (the next song after
   each race; shuffle: a random song at the start, after each race and when a song
   ends; or always the same song), SoundFont (the instruments of the MIDI music: put
-  other .sf2 files into port/assets and pick one; used from the next song) and more.
-  The list scrolls.
+  other .sf2 files into port/assets and pick one; used from the next song), videos
+  (standard, high-res or high-res upscaled: for the Steam edition's files; not in the
+  web edition) and more. The list scrolls.
 
 MODS (F7, or F1 and then Mods)
   How the rivals ride and fight (also as at another level), the number of riders,
@@ -141,6 +146,9 @@ IF SOMETHING GOES WRONG
   then Restroom -> Sound Mix (a volume at 0 or a Mute box ticked).
   Small hitches while racing: set Race resolution to 640x480 in F1 (Options).
   No videos: they play only when the VIDEO folder is in this folder (see 1).
+  Blurred videos although you have the Steam edition: look at Videos in F1.
+  "no files": the .mp4 files are not in VIDEO (or VIDEO_UP). "no decoder":
+  this is a Windows "N" edition; Microsoft's Media Feature Pack adds it.
 
 LICENSES
   licenses\ has the licenses of the parts that are not the game: SDL2,

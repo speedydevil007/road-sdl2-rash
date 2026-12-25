@@ -65,7 +65,7 @@ The wide view and the draw distance only change what is drawn: a race plays out 
 * **Faithful audio.** MIDI music through [TinySoundFont](https://github.com/schellingb/tinysoundfont) with the game's own AWE32 instrument banks and the GeneralUser GS SoundFont. Optional **in-race music** plays the soundtrack through the races. The menu music moves to the next song after each race (or shuffles), and you can pick another SoundFont (`.sf2`) in the options. The Restroom's **Sound Mix** sets the game's own volumes: master, menu music, your engine, effects, race music, other engines and the police siren.
 * **Saved games.** Load Game and Save Game As open a list of your saves; a new save takes a typed name.
 * **Works with the Steam edition.** The files of *Road Rash* on Steam (the 30th Anniversary release) work as well as the 1996 CD's. Players report that the GOG edition works the same way.
-* **Videos.** With the game's `VIDEO` folder copied in, the logos, the intro and the race videos play, decoded by the port itself.
+* **Videos.** With the game's `VIDEO` folder copied in, the logos, the intro and the race videos play. The Steam edition's sharp `.mp4` versions play too, on Windows as they are and on Linux with `ffmpeg` installed. **Videos** in the F1 options chooses *standard* (the 1996 videos), *high-res* or *high-res upscaled*.
 * **Checked against the original.** 14 scripted race replays must match the original game's results frame for frame before a build is released.
 * **Classic HUD toggle (F10)** and the original Escape-to-quit prompt in races.
 * **Plays in the browser.** Drop your game data onto the web page and race in Chrome, Firefox, Safari or Edge.
@@ -88,7 +88,7 @@ This is a "bring your own game" port: **no game files are included.** Copy these
 
 | Your copy | Copy these |
 | :--- | :--- |
-| **Steam** (30th Anniversary release) | `RoadRash95.exe`, `AUDIO/`, `DATA/`, `IMAGES/`, `TEXT/`, `VIDEO/` (in Steam: right-click the game → Manage → Browse local files) |
+| **Steam** (30th Anniversary release) | `RoadRash95.exe`, `AUDIO/`, `DATA/`, `IMAGES/`, `TEXT/`, `VIDEO/`, and `VIDEO_UP/` (1 GB) if you want the upscaled videos (in Steam: right-click the game → Manage → Browse local files) |
 | **GOG** (30th Anniversary release) | The same files as for Steam, from the game's install folder (reported working by players) |
 | **1996 PC CD-ROM or ISO** | `ROADRASH.EXE`, `AUDIO/`, `DATA/`, `IMAGES/`, `TEXT/`, and `VIDEO/` for the videos |
 
@@ -100,7 +100,7 @@ The port reads the files and changes nothing in them. **To update,** unpack the 
 | **Linux & Steam Deck** | [`linux/`](linux/) | Copy the game files beside `roadrash.sh`, then `chmod +x roadrash.sh roadrash-port && ./roadrash.sh`. On a Deck, add `roadrash.sh` as a Non-Steam Game. |
 | **Web** | [`web/`](web/) | Build `index.data` with `python3 web/pack_game_files.py <folder-with-gamefiles>`, then drop it onto the page (or serve locally with `python3 web/serve.py 8765`). |
 
-**Requirements:** 64-bit Windows 10/11, or any x86-64 Linux from 2012 on (glibc 2.17+), or a current desktop browser. Nothing to install: SDL2 ships with the Windows build and is built into the Linux one. macOS, ARM and 32-bit systems have no native build; the web edition is the way to play there (untested). About 40–55 MB for the program plus about 43 MB of game files.
+**Requirements:** 64-bit Windows 10/11, or any x86-64 Linux from 2012 on (glibc 2.17+), or a current desktop browser. Nothing to install: SDL2 ships with the Windows build and is built into the Linux one. Only the sharp Steam videos need `ffmpeg` on Linux; without it the 1996 ones play. macOS, ARM and 32-bit systems have no native build; the web edition is the way to play there (untested). About 40–55 MB for the program plus about 43 MB of game files.
 
 **Tested so far:** scripted races match the reference results on Windows 11 and Ubuntu 22.04, and in Chrome. The Steam Deck, Windows 7/8.1 and the other browsers are untested; reports are welcome.
 

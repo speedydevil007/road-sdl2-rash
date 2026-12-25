@@ -100,8 +100,9 @@ OPTIONS (F1 / Shift+F10)
   music, and stops for the loading and the videos), menu music (the next song after
   each race; shuffle: a random song at the start, after each race and when a song
   ends; or always the same song), SoundFont (the instruments of the MIDI music: put
-  other .sf2 files into port/assets and pick one; used from the next song) and more.
-  The list scrolls.
+  other .sf2 files into port/assets and pick one; used from the next song), videos
+  (standard, high-res or high-res upscaled: for the Steam edition's files; not in the
+  web edition) and more. The list scrolls.
 
 MODS (F7, or F1 and then Mods)
   How the rivals ride and fight (also as at another level), the number of riders,
@@ -146,8 +147,15 @@ IF SOMETHING GOES WRONG
   then Restroom -> Sound Mix (a volume at 0 or a Mute box ticked).
   Small hitches while racing: set Race resolution to 640x480 in F1 (Options).
   The game's videos (logos, intro, race videos) play when you have them: a
-  VIDEO/ folder next to ROADRASH.EXE. The program decodes them itself; no
-  ffmpeg is needed. Without them the game skips them.
+  VIDEO/ folder next to ROADRASH.EXE. Without them the game skips them.
+  The Steam edition has each video twice in that folder: an .AVI of 1996,
+  which the program decodes itself, and a much sharper .mp4, which needs the
+  ffmpeg program of your distribution. "Videos" in F1 (Options) chooses:
+  standard (.AVI), high-res (.mp4) or high-res upscaled (a second set of
+  .mp4: copy the folder VIDEO_UP/ too, 1 GB). Where a .mp4 cannot be played
+  its .AVI plays, and Videos says why: "no ffmpeg", "no files" (not in
+  VIDEO/ or VIDEO_UP/) or "failed". "Small videos" in the game's own options
+  are always the .AVI.
   From the Steam edition (the 30th Anniversary release): copy
   RoadRash95.exe and the folders AUDIO, DATA, IMAGES, TEXT and VIDEO from
   the game's Steam folder into this folder, without renaming anything. The
