@@ -157,9 +157,6 @@ The original game's typed cheat codes work too: during a race type `xyzzy`, then
 
 For the Plus tuning preset, copy `port/userdata/mods-plus.ini.example` to `port/userdata/mods.ini` (this replaces the mods you have set). [MODS.md](MODS.md) documents every setting.
 
-> [!NOTE]
-> **Source code:** the complete decompiled C source (~97,000 lines of structured, typed, readable C with modding hooks and tools) is in final cleanup and will be open-sourced soon.
-
 ---
 
 ## Support the Project
@@ -172,7 +169,7 @@ If you enjoy playing this modern port or appreciate the 1.5 years of reverse eng
   </a>
 </p>
 
-Your support directly funds ongoing retro game preservation, source code cleanup, additional platform testing, and future feature developments.
+Your support directly funds ongoing retro game preservation, additional platform testing, and future feature developments.
 
 ---
 
