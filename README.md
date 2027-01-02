@@ -56,7 +56,7 @@ The wide view and the draw distance only change what is drawn: a race plays out 
 
 ## In Every Mode
 
-* **Full controller support.** Xbox, PlayStation, Switch Pro and Steam Deck controllers work out of the box: analog steering, triggers for throttle and brake, and the game's own "Configure Input" screen for remapping. Rumble on hits, collisions and crashes.
+* **Full controller support.** Xbox, PlayStation, Switch Pro and Steam Deck controllers work out of the box: analog steering, triggers for throttle and brake, and the game's own "Configure Input" screen for remapping. Rumble on hits, collisions and crashes. Several controllers work at the same time, and you can connect one while the game runs. If yours does nothing, see GAMEPAD in the `README.txt` of your download.
 * **Smooth scaling filter.** The picture is scaled to your display with a Catmull-Rom filter by default. Sharp, nearest, linear, integer scaling and CRT scanlines are in the options.
 * **Mouse in the menus.** Point at an item to pick it and click to choose it, as in the original game. The F1 options and the mods menu work the same way.
 * **Options menu (F1).** Fullscreen, filter, resolution, VSync, volumes, controller and more, changeable mid-race.

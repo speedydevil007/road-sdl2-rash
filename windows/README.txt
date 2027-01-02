@@ -75,7 +75,7 @@ KEYS
   F11 or Alt+Enter      fullscreen or window
   F12                   quit at once
 
-GAMEPAD (Xbox-style, connected before starting)
+GAMEPAD (Xbox-style; several at once work too, and you can connect one at any time)
   Left stick or D-pad   steer (in race), navigate (in menus)
   Right trigger or A    speed up (in race), confirm (in menus)
   A                     also nitro, on the nitro bikes (the N key)
@@ -85,6 +85,12 @@ GAMEPAD (Xbox-style, connected before starting)
   Y                     backhand (in race)
   Start                 pause (in race), confirm (in menus)
   Back                  next music track (in race), back / cancel (in menus)
+  A controller that does nothing: first see that "Game controller" is on in the
+  options (F1). Then look for the lines with [pad] in port/userdata/last_run.log.
+  If it says "unknown type", get the free list of controllers, gamecontrollerdb.txt,
+  from https://github.com/mdqinc/SDL_GameControllerDB and put it into the game
+  folder, where AUDIO and DATA are. Then start the game again. (Not in the web
+  edition.)
 
 OPTIONS (F1 / Shift+F10)
   Up/Down picks, Left/Right changes, Esc or F1 closes. With the mouse: point at a
